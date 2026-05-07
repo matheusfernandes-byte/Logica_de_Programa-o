@@ -1,0 +1,3 @@
+{'id': 1, 'marca': 'Honda', 'pre�o': 40.0, 'modelo': 'City'}
+{'id': 2, 'marca': 'Chevrolet', 'pre�o': 20.0, 'modelo': 'Corsa'}
+{'id': 3, 'marca': 'Honda', 'pre�o': 80.0, 'modelo': 'Civic'}
