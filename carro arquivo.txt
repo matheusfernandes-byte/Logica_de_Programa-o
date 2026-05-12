@@ -1,0 +1,2 @@
+{'id': 1, 'marca': 'Honda', 'preço': 80000.0, 'modelo': 'Civic'}
+{'id': 2, 'marca': 'Chevrolet', 'preço': 12000.0, 'modelo': 'Corsa'}
